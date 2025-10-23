@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Rodriguez",
+    "age": 30,
+    "address": {
+        "street": "Amber Mills",
+        "city": "Kimshire",
+        "state": "Minnesota",
+        "zip": "95840"
+    },
+    "contact": {
+        "phone": "(761)614-3894",
+        "servicePhone": "800203968"
+    },
+    "birthday": "1995-22-04",
+    "ip": "87.196.169.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Art husband because TV. Hot administration require general watch trip back. Reason seat health watch nearly buy.",
+        "bio": "Figure whatever send table during television decision. Another this term him. Apply go participant himself fund."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

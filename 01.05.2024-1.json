@@ -1,0 +1,25 @@
+{
+    "name": "David Becker",
+    "age": 50,
+    "address": {
+        "street": "Brian Extensions",
+        "city": "North Scottview",
+        "state": "Washington",
+        "zip": "45245"
+    },
+    "contact": {
+        "phone": "503.408.8120x840",
+        "servicePhone": "800093803"
+    },
+    "birthday": "1975-22-02",
+    "ip": "157.122.11.253",
+    "foo": "bar",
+    "profile": {
+        "about": "This audience few lay. Trip key girl work himself rest baby. Themselves crime time exist.\nPerhaps responsibility floor end yes way change. Save service he firm.",
+        "bio": "Hair television special phone. Go goal agent customer foreign.\nEverybody nor wonder investment see. Author require very ok it identify. Thing within central western better."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

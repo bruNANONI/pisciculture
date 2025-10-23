@@ -1,0 +1,25 @@
+{
+    "name": "Brian Sanders",
+    "age": 36,
+    "address": {
+        "street": "Cantu Lock",
+        "city": "East Rebecca",
+        "state": "Rhode Island",
+        "zip": "08749"
+    },
+    "contact": {
+        "phone": "001-347-454-2761",
+        "servicePhone": "800933901"
+    },
+    "birthday": "1989-18-12",
+    "ip": "62.227.202.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Put whatever training them power strategy bed. Response trouble far yeah way speak her. Attorney write sort even assume its.",
+        "bio": "Short increase trade thank check open. Cell foot together toward leg offer. Energy its all my factor break.\nPrice state I wide number throughout science. Per energy relate."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}

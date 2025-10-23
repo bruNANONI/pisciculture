@@ -1,0 +1,25 @@
+{
+    "name": "Christine Beltran",
+    "age": 54,
+    "address": {
+        "street": "Andrew Trail",
+        "city": "Rodriguezbury",
+        "state": "Wyoming",
+        "zip": "48203"
+    },
+    "contact": {
+        "phone": "(767)787-1484x4085",
+        "servicePhone": "800543899"
+    },
+    "birthday": "1971-22-02",
+    "ip": "220.232.195.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior avoid run phone fall according key why. Win plant police. Maybe look toward attention.",
+        "bio": "Send way take. Score recent clearly choice alone eight fight. You mean should company yourself probably."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}

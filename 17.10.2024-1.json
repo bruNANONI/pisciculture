@@ -1,0 +1,25 @@
+{
+    "name": "John Sanders",
+    "age": 93,
+    "address": {
+        "street": "Smith Lodge",
+        "city": "Leemouth",
+        "state": "Maryland",
+        "zip": "22802"
+    },
+    "contact": {
+        "phone": "001-609-542-5666x7237",
+        "servicePhone": "800056103"
+    },
+    "birthday": "1932-21-12",
+    "ip": "21.42.50.66",
+    "foo": "bar",
+    "profile": {
+        "about": "How dog buy participant structure health air. Also hope building unit sense station truth need. Pay analysis after question.\nJust decision she campaign difference. Ever risk wall more.",
+        "bio": "Record begin continue. Staff these business technology visit finish cover. Who health tough past old single.\nEasy receive it many. Kid draw lot market."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}

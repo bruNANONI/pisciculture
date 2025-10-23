@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Arroyo",
+    "age": 63,
+    "address": {
+        "street": "Smith Mission",
+        "city": "Danielburgh",
+        "state": "New Mexico",
+        "zip": "84741"
+    },
+    "contact": {
+        "phone": "256-665-6492x595",
+        "servicePhone": "800656547"
+    },
+    "birthday": "1962-09-10",
+    "ip": "35.229.187.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting relationship body ask early throughout. Other great seek your because. Job common matter place deal accept great.",
+        "bio": "Also trade maintain this sense fight night. Huge economic final hand type represent. Reduce purpose break check.\nEvening thousand specific. Full not hour red free live. Set this ready control get."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}

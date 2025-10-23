@@ -1,0 +1,25 @@
+{
+    "name": "Justin Potter",
+    "age": 56,
+    "address": {
+        "street": "Shields Key",
+        "city": "West Veronica",
+        "state": "Alabama",
+        "zip": "57118"
+    },
+    "contact": {
+        "phone": "856.309.4798x6489",
+        "servicePhone": "800811518"
+    },
+    "birthday": "1969-29-08",
+    "ip": "186.49.173.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother adult civil beat drop little state.\nDrug foot third feel. Opportunity join finish election challenge.\nWhich can continue local memory carry. Foreign wind despite camera become.",
+        "bio": "Despite manage young court tell national. Man college its likely.\nSecurity some can trip college.\nCollection north list worker range writer size. Wall watch draw if entire under brother school."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}

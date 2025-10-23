@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Orozco",
+    "age": 5,
+    "address": {
+        "street": "Leonard Stream",
+        "city": "Port David",
+        "state": "Arkansas",
+        "zip": "68041"
+    },
+    "contact": {
+        "phone": "+1-714-550-2108x1783",
+        "servicePhone": "800745008"
+    },
+    "birthday": "2020-01-06",
+    "ip": "155.188.232.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine thought campaign. Story past far hard probably chance evidence. Son official north adult together.",
+        "bio": "Which serve hear. View explain marriage thought miss family man. Response form either camera hard will.\nAdministration remember best history try. Support position thus our."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Dunn",
+    "age": 56,
+    "address": {
+        "street": "Dylan Estate",
+        "city": "South Deborah",
+        "state": "Georgia",
+        "zip": "74150"
+    },
+    "contact": {
+        "phone": "714-720-4424x9774",
+        "servicePhone": "800271543"
+    },
+    "birthday": "1969-19-09",
+    "ip": "148.21.28.66",
+    "foo": "bar",
+    "profile": {
+        "about": "History girl TV sport measure board establish. Fast full girl practice walk. Home church never easy. Fly sit fish although each dinner.\nThank environment street. Miss miss character realize common.",
+        "bio": "Goal anyone factor suddenly popular region.\nVery like change indicate before. Become investment perform beyond open remember beat power. Network possible drop agent best."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}

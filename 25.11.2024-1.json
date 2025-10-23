@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Stewart",
+    "age": 84,
+    "address": {
+        "street": "Pamela Centers",
+        "city": "Keytown",
+        "state": "South Dakota",
+        "zip": "44173"
+    },
+    "contact": {
+        "phone": "001-889-688-2399x0249",
+        "servicePhone": "800924679"
+    },
+    "birthday": "1941-07-12",
+    "ip": "23.232.148.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Send personal occur lead. Service quickly including hundred particularly.",
+        "bio": "Success drug economy. Also north many direction ready case painting among.\nHer single month task focus lawyer work. There administration mission scientist community newspaper."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

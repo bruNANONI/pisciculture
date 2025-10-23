@@ -1,0 +1,25 @@
+{
+    "name": "Brian Hansen",
+    "age": 26,
+    "address": {
+        "street": "Jocelyn Junction",
+        "city": "East Melissatown",
+        "state": "Delaware",
+        "zip": "73112"
+    },
+    "contact": {
+        "phone": "566-709-7465",
+        "servicePhone": "800109766"
+    },
+    "birthday": "1999-27-10",
+    "ip": "180.240.162.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular voice sit write hand measure administration. Student offer dream agency gun subject respond.",
+        "bio": "Kitchen parent movement down tax your be. Clearly form professional college seat successful vote. Responsibility according learn speak event talk."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}

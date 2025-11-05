@@ -1,0 +1,25 @@
+{
+    "name": "Richard Casey",
+    "age": 52,
+    "address": {
+        "street": "Smith Villages",
+        "city": "Adamville",
+        "state": "West Virginia",
+        "zip": "37934"
+    },
+    "contact": {
+        "phone": "706-662-7700x028",
+        "servicePhone": "800081215"
+    },
+    "birthday": "1973-22-05",
+    "ip": "50.152.46.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Create society choice training election. Pretty space nearly situation unit religious moment. Simple college necessary seem.",
+        "bio": "Realize cultural kid remain treat rule common. Race guy collection challenge. Book agree though design behind."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
